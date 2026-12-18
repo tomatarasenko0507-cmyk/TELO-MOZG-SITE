@@ -6,8 +6,9 @@
   --container:1344px;
 }
 *{box-sizing:border-box}
-html{scroll-padding-top:122px;scroll-behavior:smooth}
-body{margin:0;font:400 17px/1.6 var(--sans);color:var(--ink);background:radial-gradient(ellipse at 76% 450px,#efdcd0,transparent 690px),var(--bg)}
+html{scroll-padding-top:110px;scroll-behavior:auto}
+html:focus-within{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.6 var(--sans);color:var(--ink);background:radial-gradient(ellipse 700px 630px at 76% 450px,#efdcd0,transparent),var(--bg)}
 img{max-width:100%;display:block}
 a{text-decoration:none;color:inherit}
 :focus-visible{outline:3px solid var(--accent-dark);outline-offset:4px}
@@ -60,6 +61,8 @@ h3{font-size:24px}
 .home .lead,.intro .lead{margin:26px 0 0;max-width:54ch;font-size:clamp(18px,1.4vw,20px);line-height:1.64}
 .hero-visual{position:relative;isolation:isolate}
 .hero-visual:before{content:'';position:absolute;inset:-8% -5% -8% -10%;background:var(--wave) center/100% 100% no-repeat;opacity:.5;z-index:-1}
+.home .hero-visual img{aspect-ratio:1}
+.intro .hero-visual img{aspect-ratio:1206/665}
 .hero-visual img{width:100%;height:auto;border-radius:32px 115px 32px 32px}
 .hero-card{position:absolute;inset:auto 24px 24px;padding:22px 24px;background:rgba(255,251,247,.74);border:var(--edge);border-radius:20px;-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px)}
 .hero-card h3{font-size:23px}
@@ -209,6 +212,8 @@ h3{font-size:24px}
  .hero-actions{margin-top:22px;gap:9px}
  .btn{font-size:16px;padding-inline:16px;gap:8px;min-height:48px}
  .hero-actions .btn{flex:auto;padding-inline:12px}
+ #forwhom .hero-actions .btn{padding-inline:10px}
+ #forwhom .hero-actions .btn-primary:after{display:none}
  .stats{padding-block:17px;margin-top:24px;grid-template-columns:1fr 1.16fr 1.2fr}
  .stat{padding-inline:9px}
  .stat strong{font-size:clamp(19px,5.3vw,26px)}
@@ -251,6 +256,6 @@ h3{font-size:24px}
  .home .hero-card p{font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){
- html{scroll-behavior:auto}
+ html,html:focus-within{scroll-behavior:auto}
  *,*:before,*:after{transition:none!important;animation:none!important}
 }
