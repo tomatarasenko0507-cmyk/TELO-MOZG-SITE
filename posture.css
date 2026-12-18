@@ -1,0 +1,54 @@
+.posture {
+  background: #91492f;
+  color: white;
+  overflow: hidden;
+}
+.posture .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  min-height: 68px;
+  position: relative;
+  padding: 10px 60px;
+}
+.posture strong { font-size: 21px; line-height: 1.25; letter-spacing: -.02em; }
+.posture span { color: #ffe2ce; font-size: 15px; font-weight: 500; margin-right: 6px; }
+.posture a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg);
+  color: #793821;
+  border-radius: 30px;
+  padding: 9px 17px;
+  line-height: 1.5;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 14px;
+}
+.posture a:hover { background: #ffe2ce; }
+.posture button {
+  position: absolute;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font: 26px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+.posture button:hover { background: #ffffff20; }
+.posture :focus-visible { outline: 2px solid white; outline-offset: 3px; }
+@media (max-width: 580px) {
+  .posture .container { flex-wrap: wrap; justify-content: flex-start; gap: 6px 14px; padding: 12px 52px 12px 20px; }
+  .posture button { right: 4px; top: 8px; }
+  .posture a { padding: 6px 12px; font-size: 13px; }
+  .posture span { display: block; font-size: 13px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .posture .container { animation: posture-in .35s ease-out; }
+  @keyframes posture-in { from { opacity: 0; transform: translateY(-10px); } }
+}
